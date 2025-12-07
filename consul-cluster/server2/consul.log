@@ -1,0 +1,67 @@
+==> Starting Consul agent...
+               Version: '1.22.0'
+            Build Date: '2025-10-27 07:52:41 +0000 UTC'
+               Node ID: '2acf6897-eeb1-8169-20e9-866e021d4934'
+             Node name: 'server2'
+            Datacenter: 'dc1' (Segment: '<all>')
+                Server: true (Bootstrap: false)
+           Client Addr: [127.0.0.1] (HTTP: 8501, HTTPS: 8544, gRPC: 8503, gRPC-TLS: 8503, DNS: 8601)
+          Cluster Addr: 127.0.0.1 (LAN: 8311, WAN: 8312)
+     Gossip Encryption: false
+      Auto-Encrypt-TLS: false
+           ACL Enabled: false
+     Reporting Enabled: false
+    ACL Default Policy: allow
+             HTTPS TLS: Verify Incoming: false, Verify Outgoing: false, Min Version: TLSv1_2
+              gRPC TLS: Verify Incoming: false, Min Version: TLSv1_2
+      Internal RPC TLS: Verify Incoming: false, Verify Outgoing: false (Verify Hostname: false), Min Version: TLSv1_2
+
+==> Log data will now stream in as it occurs:
+
+2025-11-15T19:26:37.769+0800 [WARN]  agent: The 'ui' field is deprecated. Use the 'ui_config.enabled' field instead.
+2025-11-15T19:26:37.774+0800 [WARN]  agent.auto_config: The 'ui' field is deprecated. Use the 'ui_config.enabled' field instead.
+2025-11-15T19:26:37.786+0800 [INFO]  agent.server.raft: initial configuration: index=0 servers=[]
+2025-11-15T19:26:37.787+0800 [INFO]  agent.server.raft: entering follower state: follower="Node at 127.0.0.1:8310 [Follower]" leader-address= leader-id=
+2025-11-15T19:26:37.787+0800 [INFO]  agent.server.serf.wan: serf: EventMemberJoin: server2.dc1 127.0.0.1
+2025-11-15T19:26:37.787+0800 [WARN]  agent.server.serf.wan: serf: Failed to re-join any previously known node
+2025-11-15T19:26:37.787+0800 [INFO]  agent.server.serf.lan: serf: EventMemberJoin: server2 127.0.0.1
+2025-11-15T19:26:37.787+0800 [INFO]  agent.router: Initializing LAN area manager
+2025-11-15T19:26:37.787+0800 [WARN]  agent.server.serf.lan: serf: Failed to re-join any previously known node
+2025-11-15T19:26:37.788+0800 [INFO]  agent.server: Adding LAN server: server="server2 (Addr: tcp/127.0.0.1:8310) (DC: dc1)"
+2025-11-15T19:26:37.788+0800 [INFO]  agent.server.autopilot: reconciliation now disabled
+2025-11-15T19:26:37.788+0800 [INFO]  agent.server: Handled event for server in area: event=member-join server=server2.dc1 area=wan
+2025-11-15T19:26:37.788+0800 [INFO]  agent.server.cert-manager: initialized server certificate management
+2025-11-15T19:26:37.789+0800 [INFO]  agent: Started DNS server: address=127.0.0.1:8601 network=udp
+2025-11-15T19:26:37.789+0800 [INFO]  agent: Started DNS server: address=127.0.0.1:8601 network=tcp
+2025-11-15T19:26:37.790+0800 [INFO]  agent.http: Registered resource endpoint: endpoint=/api/demo/v1/album
+2025-11-15T19:26:37.790+0800 [INFO]  agent.http: Registered resource endpoint: endpoint=/api/demo/v1/concept
+2025-11-15T19:26:37.790+0800 [INFO]  agent.http: Registered resource endpoint: endpoint=/api/demo/v2/artist
+2025-11-15T19:26:37.790+0800 [INFO]  agent.http: Registered resource endpoint: endpoint=/api/demo/v2/album
+2025-11-15T19:26:37.790+0800 [INFO]  agent.http: Registered resource endpoint: endpoint=/api/demo/v2/festival
+2025-11-15T19:26:37.790+0800 [INFO]  agent.http: Registered resource endpoint: endpoint=/api/demo/v1/recordlabel
+2025-11-15T19:26:37.790+0800 [INFO]  agent.http: Registered resource endpoint: endpoint=/api/multicluster/v2/exportedservices
+2025-11-15T19:26:37.791+0800 [INFO]  agent.http: Registered resource endpoint: endpoint=/api/multicluster/v2/namespaceexportedservices
+2025-11-15T19:26:37.791+0800 [INFO]  agent.http: Registered resource endpoint: endpoint=/api/multicluster/v2/partitionexportedservices
+2025-11-15T19:26:37.791+0800 [INFO]  agent.http: Registered resource endpoint: endpoint=/api/multicluster/v2/computedexportedservices
+2025-11-15T19:26:37.791+0800 [INFO]  agent.http: Registered resource endpoint: endpoint=/api/internal/v1/tombstone
+2025-11-15T19:26:37.791+0800 [INFO]  agent.http: Registered resource endpoint: endpoint=/api/demo/v1/executive
+2025-11-15T19:26:37.791+0800 [INFO]  agent.http: Registered resource endpoint: endpoint=/api/demo/v1/artist
+2025-11-15T19:26:37.792+0800 [INFO]  agent.http: Registered resource endpoint: endpoint=/api/multicluster/v2/computedexportedservices
+2025-11-15T19:26:37.792+0800 [INFO]  agent.http: Registered resource endpoint: endpoint=/api/internal/v1/tombstone
+2025-11-15T19:26:37.792+0800 [INFO]  agent.http: Registered resource endpoint: endpoint=/api/demo/v1/executive
+2025-11-15T19:26:37.792+0800 [INFO]  agent.http: Registered resource endpoint: endpoint=/api/demo/v1/artist
+2025-11-15T19:26:37.792+0800 [INFO]  agent.http: Registered resource endpoint: endpoint=/api/demo/v1/album
+2025-11-15T19:26:37.792+0800 [INFO]  agent.http: Registered resource endpoint: endpoint=/api/demo/v1/concept
+2025-11-15T19:26:37.792+0800 [INFO]  agent.http: Registered resource endpoint: endpoint=/api/demo/v2/artist
+2025-11-15T19:26:37.792+0800 [INFO]  agent.http: Registered resource endpoint: endpoint=/api/demo/v2/album
+2025-11-15T19:26:37.792+0800 [INFO]  agent.http: Registered resource endpoint: endpoint=/api/demo/v2/festival
+2025-11-15T19:26:37.792+0800 [INFO]  agent.http: Registered resource endpoint: endpoint=/api/demo/v1/recordlabel
+2025-11-15T19:26:37.792+0800 [INFO]  agent.http: Registered resource endpoint: endpoint=/api/multicluster/v2/exportedservices
+2025-11-15T19:26:37.792+0800 [INFO]  agent.http: Registered resource endpoint: endpoint=/api/multicluster/v2/namespaceexportedservices
+2025-11-15T19:26:37.792+0800 [INFO]  agent.http: Registered resource endpoint: endpoint=/api/multicluster/v2/partitionexportedservices
+2025-11-15T19:26:37.792+0800 [INFO]  agent: Starting server: address=127.0.0.1:8501 network=tcp protocol=http
+2025-11-15T19:26:37.792+0800 [INFO]  agent: Starting server: address=127.0.0.1:8544 network=tcp protocol=https
+2025-11-15T19:26:37.792+0800 [INFO]  agent: Started gRPC listeners: port_name=grpc address=127.0.0.1:8503 network=tcp
+2025-11-15T19:26:37.792+0800 [ERROR] agent: Error starting agent: error="listen tcp 127.0.0.1:8503: bind: address already in use"
+2025-11-15T19:26:37.792+0800 [INFO]  agent: Exit code: code=1
+2025-11-15T19:26:37.792+0800 [ERROR] agent: gRPC server failed: port_name=grpc error="accept tcp 127.0.0.1:8503: use of closed network connection"

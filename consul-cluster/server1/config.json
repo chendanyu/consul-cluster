@@ -1,0 +1,25 @@
+{
+  "datacenter": "dc1",
+  "node_name": "server1",
+  "data_dir": "/data/consul/consul-cluster/server1/data",
+  "bind_addr": "127.0.0.1",
+  "client_addr": "127.0.0.1",
+  "advertise_addr": "127.0.0.1",
+  "bootstrap_expect": 3,
+  "server": true,
+  "ui": true,
+  "log_level": "INFO",
+  "ports": {
+    "http": 8500,
+    "https": 8543,
+    "grpc": 8502,
+    "grpc_tls": -1,  
+    "dns": 8600,
+    "server": 8300,
+    "serf_lan": 8301,
+    "serf_wan": 8302
+  },
+  "connect": {
+    "enabled": true
+  }
+}
